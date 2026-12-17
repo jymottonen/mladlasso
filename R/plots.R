@@ -59,7 +59,8 @@ plot.fusedladlasso<-function(x, xlab="Explaining variable", ylim=c(min(x$beta[-1
 #' @importFrom grDevices dev.off pdf
 #' @importFrom graphics abline axis lines points title
 #' @export
-plot.smoothedladlasso<-function(x, xlab="Explaining variable", ylim=c(min(x$beta[-1,]),max(x$beta[-1,])),  
+plot.smoothedladlasso<-function(x, xlab="Explaining variable", 
+                                ylim=c(min(x$beta[-1,]),max(x$beta[-1,])),  
                              output="screen", lambda=x$lambda,
                              file="Rplots.pdf", width=7, height=7, ...)
 {
