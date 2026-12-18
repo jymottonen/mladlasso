@@ -88,7 +88,6 @@ lambda1s.cv<-function(Y,X,tp=1:dim(Y)[2],lad=TRUE,lambda.min=0,lambda.max=5,
   
   initialB<-NULL
   groups<-rep(1:k,times=m)
-  print(groups)
   for(i1 in 1:len)
   {
     print(paste("i1=",i1))
